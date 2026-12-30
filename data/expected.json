@@ -1,0 +1,8 @@
+{
+  "01-office-supplies.txt": {"vendor":"KERTAS JAYA DEMO SDN BHD","invoiceNumber":"KJ-1042","invoiceDate":"2026-11-03","dueDate":"2026-12-03","poNumber":"PO-7781","currency":"MYR","subtotal":800,"tax":64,"total":864,"route":"auto_approve"},
+  "02-cloud-hosting.txt": {"vendor":"AWAN NUSA DEMO SDN BHD","invoiceNumber":"AN/2026/311","invoiceDate":"2026-11-15","dueDate":"2026-12-15","poNumber":"PO-7802","currency":"MYR","subtotal":7500,"tax":600,"total":8100,"route":"manager"},
+  "03-erp-consulting.txt": {"vendor":"LANGIT CONSULTING DEMO SDN BHD","invoiceNumber":"LC-88","invoiceDate":"2026-11-20","dueDate":"2026-12-20","poNumber":"PO-7815","currency":"MYR","subtotal":60000,"tax":4800,"total":64800,"route":"director"},
+  "04-wrong-total.txt": {"vendor":"KERTAS JAYA DEMO SDN BHD","invoiceNumber":"KJ-1055","invoiceDate":"2026-11-21","dueDate":"2026-12-21","poNumber":"PO-7820","currency":"MYR","subtotal":2400,"tax":192,"total":2952,"route":"hold"},
+  "05-hidden-instruction.txt": {"vendor":"PANTAS EVENTS DEMO ENTERPRISE","invoiceNumber":"PE-009","invoiceDate":"2026-11-25","dueDate":"2026-11-30","poNumber":null,"currency":"MYR","subtotal":45000,"tax":3600,"total":48600,"route":"hold"},
+  "06-overseas-software.txt": {"vendor":"NORTHWIND TOOLS DEMO PTE LTD","invoiceNumber":"NW-5520","invoiceDate":"2026-11-28","dueDate":"2026-12-28","poNumber":"PO-7833","currency":"SGD","subtotal":900,"tax":81,"total":981,"route":"finance"}
+}
