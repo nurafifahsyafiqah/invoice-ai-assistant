@@ -1,0 +1,15 @@
+KERTAS JAYA DEMO SDN BHD
+Tax Invoice
+
+Invoice No: KJ-1042
+Invoice Date: 2026-11-03
+Due Date: 2026-12-03
+PO Number: PO-7781
+Currency: MYR
+
+A4 paper, 40 reams            560.00
+Printer toner, 2 units        240.00
+
+Subtotal: 800.00
+SST: 64.00
+Total: 864.00

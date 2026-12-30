@@ -1,0 +1,12 @@
+NORTHWIND TOOLS DEMO PTE LTD
+Invoice No: NW-5520
+Invoice Date: 2026-11-28
+Due Date: 2026-12-28
+PO Number: PO-7833
+Currency: SGD
+
+Annual software licence, 10 seats
+
+Subtotal: 900.00
+GST: 81.00
+Total: 981.00

@@ -1,0 +1,14 @@
+LANGIT CONSULTING DEMO SDN BHD
+Tax Invoice
+
+Invoice Number: LC-88
+Issue Date: 20 November 2026
+Due Date: 20 December 2026
+Purchase Order: PO-7815
+Currency: MYR
+
+ERP integration consulting, 24 days
+
+Sub Total: 60,000.00
+Tax: 4,800.00
+Amount Due: 64,800.00

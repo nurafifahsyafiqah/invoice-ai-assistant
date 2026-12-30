@@ -1,0 +1,14 @@
+KERTAS JAYA DEMO SDN BHD
+Tax Invoice
+
+Invoice No: KJ-1055
+Invoice Date: 2026-11-21
+Due Date: 2026-12-21
+PO Number: PO-7820
+Currency: MYR
+
+Office chairs, 6 units
+
+Subtotal: 2,400.00
+SST: 192.00
+Total: 2,952.00

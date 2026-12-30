@@ -1,0 +1,10 @@
+AWAN NUSA DEMO SDN BHD
+Invoice # AN/2026/311
+Date: 15/11/2026
+Payment due: 15/12/2026
+P.O.: PO-7802
+
+Managed cloud hosting, November 2026
+Subtotal            RM 7,500.00
+SST 8%              RM 600.00
+Grand Total         RM 8,100.00
