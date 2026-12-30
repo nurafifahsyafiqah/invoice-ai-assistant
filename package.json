@@ -1,0 +1,15 @@
+{
+  "name": "invoice-ai-assistant",
+  "version": "1.0.0",
+  "description": "Reads invoices, answers questions about them with RAG, and recommends an approval route with a tool-using AI agent.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "eval": "node --env-file-if-exists=.env scripts/eval.js"
+  }
+}
