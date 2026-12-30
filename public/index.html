@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice AI assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1>Invoice AI assistant</h1><p id="mode" role="status"></p></header>
+  <main>
+    <section aria-labelledby="invoice-title">
+      <h2 id="invoice-title">Invoice</h2>
+      <label for="sample">Sample invoice</label>
+      <select id="sample"></select>
+      <label for="text">Invoice text</label>
+      <textarea id="text" rows="18" spellcheck="false"></textarea>
+      <button id="process">Process invoice</button>
+    </section>
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">Approval route</h2>
+      <div id="result" aria-live="polite"><p class="muted">Process an invoice to see its route.</p></div>
+    </section>
+    <section class="wide" aria-labelledby="ask-title">
+      <h2 id="ask-title">Ask about the policy or processed invoices</h2>
+      <form id="ask">
+        <label for="question">Question</label>
+        <div class="row"><input id="question" maxlength="500" required value="When is an invoice put on hold?"><button>Ask</button></div>
+      </form>
+      <div id="answer" aria-live="polite"></div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
